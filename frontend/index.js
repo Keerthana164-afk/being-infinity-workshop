@@ -15,8 +15,8 @@ var users = [
 
 var curId=0;
 
-function toggleUser(id){
-    curId=id;
+function toggleUser(){
+
     curId = (curId + 1) % users.length;
     var userImage = docuement.getElementById("user-image");
     var userName = document.getElementById("user-name");
