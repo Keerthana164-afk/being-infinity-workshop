@@ -29,13 +29,10 @@ body{
     width: 100%;
 }
 .nav{
-    background-color: lightgoldenrodyellow;
+    background-color: #333;
     overflow: hidden;
     display: flex;
-    border-style: solid;
-    border-width: 2px;
-    border-color: black;
-    text-align: center;
     justify-content: center;
-    padding: 10px;
+    padding: 10px 0;
+    border-bottom: 2px solid #444;
 }
