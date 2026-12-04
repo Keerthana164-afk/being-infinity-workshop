@@ -28,3 +28,14 @@ body{
 .card img{
     width: 100%;
 }
+.nav{
+    background-color: lightgoldenrodyellow;
+    overflow: hidden;
+    display: flex;
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    text-align: center;
+    justify-content: center;
+    padding: 10px;
+}
